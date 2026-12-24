@@ -26,3 +26,8 @@ This project is a diet assistant chatbot that takes information such as age, wei
 ## Developer
 
 Developed as a freelance project.
+
+
+## Project Preview
+
+![AI Diet Assistant](diet-assistant.png)
